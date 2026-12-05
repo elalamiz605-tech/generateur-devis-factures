@@ -4,6 +4,11 @@ Une application web pour créer des **devis** et des **factures** professionnels
 
 **👉 Utiliser l'application : https://elalamiz605-tech.github.io/generateur-devis-factures/**
 
+[![L'éditeur : formulaire à gauche, aperçu A4 en direct à droite](docs/screenshots/editeur.jpg)](https://elalamiz605-tech.github.io/generateur-devis-factures/)
+
+<p align="center"><img src="docs/screenshots/devis.jpg" alt="Exemple de devis prêt à imprimer, avec TVA et total TTC" width="560"></p>
+<p align="center"><sub>Exemple de devis fictif, prêt à imprimer ou à enregistrer en PDF.</sub></p>
+
 ## Fonctionnalités
 
 ### Éditeur
